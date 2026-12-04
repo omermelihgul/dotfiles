@@ -48,14 +48,11 @@ case "$OSTYPE" in
     repos() {
         cd ~/Documents/repos/$1
     }
-
     export PNPM_HOME="$HOME/Library/pnpm"
-    eval "$(/opt/homebrew/bin/brew shellenv zsh)"
     ;;
   linux*)
     alias ls='ls --color=auto'
     export PNPM_HOME="${XDG_DATA_HOME:-$HOME/.local/share}/pnpm"
-    eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
     ;;
 esac
 
